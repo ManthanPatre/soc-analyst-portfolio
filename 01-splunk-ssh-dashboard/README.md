@@ -10,7 +10,7 @@ Build a Splunk dashboard that helps a SOC analyst quickly see authentication act
 
 ## Dashboard overview
 ![Dashboard overview](screenshots/dashboard-overview.png)
-
+![](screenshots/geolocation-map.png)
 A shared **Time Range** filter drives every panel.
 
 ## Panels
