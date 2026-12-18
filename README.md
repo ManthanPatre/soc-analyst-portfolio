@@ -9,7 +9,7 @@ Build a Splunk dashboard that helps a SOC analyst quickly see authentication act
 - **Note:** this is a sample/lab dataset used for learning, not logs from a production system. The four event types add up to the 1,200 total events.
 
 ## Dashboard overview
-![Dashboard overview](screenshots/dashboard-overview.png)
+![Dashboard overview](dashboard-overview.png)
 
 A shared **Time Range** filter drives every panel.
 
